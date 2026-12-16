@@ -44,7 +44,7 @@ Test set (95 fraud cases, thresholds chosen on training data):
 | Random Forest             | 71            | 24           | 4            | 0.95           | 0.75           | 0.79           |
 | **XGBoost (final)** | **71**  | **24** | **2**  | **0.97** | **0.75** | **0.83** |
 
-![Precision-recall curves](fraud-detection\reports\figures\all_models_pr_curve.png)
+![Precision-recall curves](reports/figures/all_models_pr_curve.png)
 
 ### Key findings
 
